@@ -1,6 +1,6 @@
 ## Hi, I'm Wei Xia
 
-I build the systems behind AI products: retrieval, evaluation, and reliable serving.
+I build AI systems from scratch and make them trustworthy: fast, reliable, and verified before they ship.
 MS in Computer Science at Northeastern University (graduating Dec 2027), currently an AI/ML engineer co-op.
 
 ### What I work on
