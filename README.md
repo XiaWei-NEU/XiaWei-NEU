@@ -1,7 +1,7 @@
 ## Hi, I'm Wei Xia
 
 I build AI systems from scratch and make them trustworthy: fast, reliable, and verified before they ship.
-MS in Computer Science at Northeastern University (graduating Dec 2027), currently an AI/ML engineer co-op.
+MS in Computer Science at Northeastern University, currently an AI/ML engineer co-op.
 
 ### What I work on
 
